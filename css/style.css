@@ -36,9 +36,27 @@ body {
   padding: 80px 0;
   background: #fff;
 }
+.visi {
+  background:#d1d1d1 ;
+  padding: 30px ;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.08);
+  text-align:left ;
+  transition: .3s;
+  height: 100%;
+}
 
+.misi {
+  background:#d1d1d1 ;
+  padding: 30px ;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.08);
+  text-align: left ;
+  transition: .3s;
+  height: 100%
+}
 .fitur-card {
-  background: #ffffff;
+  background: #fdfcfc;
   padding: 30px;
   border-radius: 15px;
   text-align: center;
@@ -149,4 +167,38 @@ body {
   border-radius: 18px;
   box-shadow: 0 10px 25px rgba(0,0,0,.08);
   animation: fadeUp .8s ease;
+}
+/* --- TUKAR REWARD CARD STYLE --- */
+.reward-card {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: var(--radius-large);
+    text-align: center;
+    box-shadow: var(--shadow-light);
+    transition: all .4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    height: 100%;
+    border: 1px solid #e0e0e0; /* Garis tipis */
+}
+
+.reward-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.reward-icon {
+    font-size: 3rem; 
+    color: var(--primary-green);
+    margin-bottom: 15px;
+    display: block; /* Memastikan ikon mengambil lebar penuh untuk margin auto */
+}
+
+.reward-card h5 {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.reward-card p.success {
+    font-size: 1.5rem;
+    margin-top: 15px;
+    margin-bottom: 20px;
 }
